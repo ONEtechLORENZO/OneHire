@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>ONE Hire – ONE Tech</title>
+<style>
+:root{color-scheme:light dark}
+body{margin:0;background:var(--color-bg);color:var(--color-fg)}
+body,.hr-wrap,.hr-login{--color-fg:#1b1a22;--color-fg-muted:#6b6878;--color-bg:#f7f6fb;--color-panel:#ffffff;--color-border-line:#e4e1ee;--color-ok:#1a7f4b;--color-warn:#a15c00;--color-bad:#c0271f;
+--font-anthropic-sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--font-anthropic-serif:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+--cds-font-size-caption:12.5px;--cds-font-size-body:14px;--cds-font-size-heading:17px;--cds-font-size-title:26px;--cds-font-weight-medium:600;
+--cds-gap-xs:4px;--cds-gap-sm:8px;--cds-gap-md:12px;--cds-gap-lg:16px;--cds-gap-xl:28px;--cds-pad-xs:4px;--cds-pad-sm:8px;--cds-pad-md:12px;--cds-pad-lg:16px;--cds-radius:10px;--cds-chart-grid:#ebe8f3}
+@media (prefers-color-scheme:dark){body,.hr-wrap,.hr-login{--color-fg:#eeecf6;--color-fg-muted:#a29fb3;--color-bg:#131219;--color-panel:#1c1b25;--color-border-line:#2f2d3d;--color-ok:#55c58a;--color-warn:#e0a04a;--color-bad:#ff7b72;--cds-chart-grid:#2a2837}}
+.hr-page{max-width:1500px;margin:0 auto;padding:20px}
+.hr-title{font-weight:600}
+.hr-kpi-num{font-weight:600}
+.dash-select{font:inherit;font-size:var(--cds-font-size-body);color:var(--color-fg);background-color:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:8px 10px}
+.hr-login{--hr-brand:#6F4DFF;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;font-family:var(--font-anthropic-sans);box-sizing:border-box}
+.hr-login-card{width:100%;max-width:360px;background:var(--color-panel);border:1px solid var(--color-border-line);border-top:3px solid var(--hr-brand);border-radius:var(--cds-radius);padding:28px;display:flex;flex-direction:column;gap:14px}
+.hr-login-card .hr-logo{width:110px}
+.hr-login-card h1{font-size:20px;margin:0}
+.hr-login-card p{margin:0;color:var(--color-fg-muted);font-size:13px}
+.hr-login-card input[type=password]{font:inherit;padding:10px 12px;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background:var(--color-bg);color:var(--color-fg)}
+.hr-login-card button{font:inherit;font-weight:600;padding:10px 12px;border:0;border-radius:var(--cds-radius);background:var(--hr-brand);color:#fff;cursor:pointer}
+.hr-login-card button:disabled{opacity:.6;cursor:wait}
+.hr-login-err{color:var(--color-bad)!important}
+.hr-visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+[hidden]{display:none!important}
+
+.hr-wrap{--hr-brand:#6F4DFF;--hr-brand-soft:color-mix(in srgb,#6F4DFF 14%,transparent);display:flex;flex-direction:column;gap:var(--cds-gap-xl);font-family:var(--font-anthropic-sans);color:var(--color-fg);font-size:var(--cds-font-size-body)}
+.hr-hero{display:flex;flex-wrap:wrap;align-items:center;gap:var(--cds-gap-lg);background:linear-gradient(120deg,var(--hr-brand-soft),transparent 70%),var(--color-panel);border:1px solid var(--color-border-line);border-top:3px solid var(--hr-brand);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
+.hr-logo{width:96px;height:auto;flex:none;color:var(--color-fg-muted)}
+.hr-hero-text{flex:1 1 260px;min-width:0}
+.hr-eyebrow{font-size:var(--cds-font-size-caption);font-weight:var(--cds-font-weight-medium);letter-spacing:.08em;text-transform:uppercase;color:var(--color-fg-muted);margin:0 0 var(--cds-gap-xs)}
+.hr-title{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0}
+.hr-nav{display:flex;flex-wrap:wrap;gap:var(--cds-gap-sm)}
+.hr-nav-btn{font:inherit;font-size:var(--cds-font-size-caption);font-weight:var(--cds-font-weight-medium);color:var(--color-fg);background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:999px;padding:var(--cds-pad-xs) var(--cds-pad-md);cursor:pointer}
+.hr-nav-btn:hover,.hr-nav-btn:focus-visible{border-color:var(--hr-brand);background:var(--hr-brand-soft)}
+.hr-pill{display:inline-block;font-size:var(--cds-font-size-caption);font-weight:var(--cds-font-weight-medium);border-radius:999px;padding:2px var(--cds-pad-sm);background:var(--hr-brand-soft);border:1px solid color-mix(in srgb,var(--hr-brand) 35%,transparent);white-space:nowrap}
+.hr-pill.hr-pill-bad{background:color-mix(in srgb,var(--color-bad) 14%,transparent);border-color:color-mix(in srgb,var(--color-bad) 40%,transparent)}
+.hr-pill.hr-pill-ok{background:color-mix(in srgb,var(--color-ok) 14%,transparent);border-color:color-mix(in srgb,var(--color-ok) 40%,transparent)}
+.hr-pill.hr-pill-muted{background:transparent;border-color:var(--color-border-line);color:var(--color-fg-muted)}
+.hr-lead{margin:var(--cds-gap-sm) 0 0;color:var(--color-fg)}
+.hr-lead b,.hr-note b{font-weight:var(--cds-font-weight-medium);font-variant-numeric:tabular-nums}
+.hr-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:var(--cds-gap-md)}
+.hr-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
+.hr-kpis .hr-card{border-left:3px solid var(--hr-brand)}
+.hr-tablecard{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-sm) var(--cds-pad-md)}
+.hr-kpi-label{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.hr-kpi-num{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums;display:inline-block;min-width:2ch;margin-top:var(--cds-gap-xs)}
+.hr-kpi-num.hr-is-bad{color:var(--color-bad)}
+.hr-kpi-num.hr-is-warn{color:var(--color-warn)}
+.hr-sec{display:flex;flex-direction:column;gap:var(--cds-gap-md)}
+.hr-h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0;padding-left:var(--cds-pad-sm);border-left:3px solid var(--hr-brand)}
+.hr-note{margin:0;color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.hr-note.hr-alert{color:var(--color-bad)}
+.hr-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--cds-gap-sm)}
+.hr-scroll{overflow-x:auto;min-height:96px}
+.hr-table{width:100%;border-collapse:collapse}
+.hr-table th{text-align:left;font-size:var(--cds-font-size-caption);font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted);padding:var(--cds-pad-sm);border-bottom:1px solid var(--color-border-line);white-space:nowrap}
+.hr-table td{padding:var(--cds-pad-sm);border-bottom:1px solid var(--color-border-line);vertical-align:top}
+.hr-table tbody tr:last-child td{border-bottom:0}
+.hr-table tbody tr:hover td{background:var(--hr-brand-soft)}
+.hr-main{font-weight:var(--cds-font-weight-medium)}
+.hr-sub{display:block;color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);margin-top:2px;overflow-wrap:anywhere}
+.hr-bad{color:var(--color-bad)}
+.hr-warn{color:var(--color-warn)}
+.hr-nowrap{white-space:nowrap;font-variant-numeric:tabular-nums}
+.hr-link{color:inherit;text-decoration:underline}
+.hr-msg{color:var(--color-fg-muted);padding:var(--cds-pad-md) var(--cds-pad-sm)}
+.hr-chart{position:relative;min-height:220px;display:flex;flex-direction:column;gap:var(--cds-gap-sm)}
+.hr-bar-row{display:grid;grid-template-columns:minmax(120px,34%) 1fr 3ch;align-items:center;gap:var(--cds-gap-sm)}
+.hr-bar-label{font-size:var(--cds-font-size-caption);overflow-wrap:anywhere}
+.hr-bar-track{height:14px;border-radius:var(--cds-radius);background:var(--cds-chart-grid)}
+.hr-bar-fill{height:100%;border-radius:var(--cds-radius);min-width:2px}
+.hr-bar-num{text-align:right;font-variant-numeric:tabular-nums}
+.hr-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:var(--cds-pad-sm);font-size:var(--cds-font-size-caption);max-width:240px;z-index:2}
+.hr-details{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.hr-details p{margin:var(--cds-gap-sm) 0 0}
+.hr-toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:var(--cds-gap-sm)}
+.hr-search{font:inherit;color:var(--color-fg);background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-sm) var(--cds-pad-md);flex:1 1 180px;min-width:0}
+.hr-search:focus-visible{outline:2px solid var(--hr-brand);outline-offset:1px}
+.hr-check{display:inline-flex;align-items:center;gap:var(--cds-gap-xs);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);white-space:nowrap}
+.hr-seg{display:inline-flex;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);overflow:hidden}
+.hr-seg-btn{font:inherit;font-size:var(--cds-font-size-caption);font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted);background:var(--color-panel);border:0;padding:var(--cds-pad-sm) var(--cds-pad-md);cursor:pointer}
+.hr-seg-btn[aria-pressed="true"]{background:var(--hr-brand);color:#fff}
+.hr-board{display:flex;gap:var(--cds-gap-md);overflow-x:auto;align-items:flex-start;padding-bottom:var(--cds-pad-sm);min-height:260px}
+.hr-col{flex:0 0 252px;display:flex;flex-direction:column;gap:var(--cds-gap-sm);background:color-mix(in srgb,var(--color-fg) 4%,transparent);border-radius:var(--cds-radius);padding:var(--cds-pad-sm)}
+.hr-col-head{display:flex;align-items:center;gap:var(--cds-gap-sm);padding:var(--cds-pad-xs)}
+.hr-col-name{font-size:var(--cds-font-size-caption);font-weight:var(--cds-font-weight-medium);border-radius:999px;padding:2px var(--cds-pad-sm);background:var(--hr-brand-soft);border:1px solid color-mix(in srgb,var(--hr-brand) 35%,transparent)}
+.hr-col-count{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);font-variant-numeric:tabular-nums}
+.hr-col-cards{display:flex;flex-direction:column;gap:var(--cds-gap-sm);max-height:640px;overflow-y:auto;min-height:40px}
+.hr-kcard{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-md);display:flex;flex-direction:column;gap:var(--cds-gap-xs)}
+.hr-kcard.hr-k-bad{border-left:3px solid var(--color-bad)}
+.hr-kcard.hr-k-warn{border-left:3px solid var(--color-warn)}
+.hr-krow{display:flex;align-items:baseline;justify-content:space-between;gap:var(--cds-gap-sm);min-width:0}
+.hr-kname{font-weight:var(--cds-font-weight-medium);overflow-wrap:anywhere;min-width:0}
+.hr-kmeta{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);overflow-wrap:anywhere}
+.hr-kwho{flex:none;font-size:var(--cds-font-size-caption);font-weight:var(--cds-font-weight-medium);border-radius:999px;padding:1px var(--cds-pad-sm);background:var(--hr-brand);color:#fff;white-space:nowrap}
+.hr-kwho.hr-kwho-soft{background:transparent;color:var(--color-fg-muted);border:1px solid var(--color-border-line)}
+.hr-kwho.hr-kwho-none{background:transparent;color:var(--color-bad);border:1px solid var(--color-bad)}
+.hr-kact{font-size:var(--cds-font-size-caption);overflow-wrap:anywhere}
+.hr-kact.hr-bad,.hr-kact.hr-warn{font-weight:var(--cds-font-weight-medium)}
+.hr-klinks{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);display:flex;flex-wrap:wrap;gap:var(--cds-gap-sm)}
+.hr-empty{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);padding:var(--cds-pad-sm)}
+</style>
+</head>
+<body>
+
+<main class="hr-login" id="accesso">
+  <form class="hr-login-card" id="accesso-form" autocomplete="on">
+    <svg class="hr-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 884 440" fill="none" role="img" aria-label="ONE Tech"><path fill="#6F4DFF" fill-rule="evenodd" d="M146.407 0c85.405 0 145.828 58.682 145.828 142.345 0 83.081-60.423 142.344-145.828 142.344C60.42 284.689 0 225.426 0 142.345 0 58.682 60.42 0 146.407 0m0 67.4c-41.251 0-69.72 30.79-69.72 74.945 0 13.534 2.68 25.81 7.578 36.332-4.452 13.592-12.806 26.558-28.505 36.887 18.38 2.472 39.62 1.741 59.681-4.992 9.124 4.346 19.552 6.718 30.966 6.718 40.669 0 69.141-30.79 69.141-74.945 0-44.156-28.472-74.946-69.141-74.946M745.508 0c84.822.001 137.688 50.547 137.689 130.721v30.793H679.851c8.134 37.184 41.837 57.518 88.897 57.518 39.506-.001 73.202-11.618 95.279-33.114h2.906v73.203c-22.658 16.268-59.264 25.568-101.677 25.568-96.443-.001-162.092-58.102-162.092-142.344C603.164 58.682 662.426 0 745.508 0m2.32 65.65c-32.535 0-60.424 18.016-67.977 49.971h134.791c-5.229-33.117-30.792-49.972-66.814-49.972" clip-rule="evenodd"/><path fill="#6F4DFF" d="M473.755 0c66.813 0 106.324 42.993 106.325 116.777v162.1h-76.117V126.073c-.001-37.762-18.588-58.673-50.541-58.674-35.44 0-56.353 23.817-56.354 66.228v145.25h-76.117V5.812h63.329l2.906 38.926h1.164C404.618 16.268 434.248 0 473.755 0"/><path fill="currentColor" d="M103.158 438.081H80.12V331.148H39.996v-20.542H143.09v20.542h-39.931zm197.841-74.105h57.402v19.966h-57.402v33.597h71.225v20.542h-94.262V310.606h94.262v20.542h-71.225zm261.92-55.29c17.854 0 30.141 3.648 40.316 11.327v25.149h-1.152c-8.64-10.367-22.078-15.934-38.204-15.934-27.262 0-45.5 18.238-45.5 45.115s18.238 45.116 45.5 45.116c15.934 0 29.373-5.376 38.204-15.935h1.152v25.15C592.868 436.161 580.389 440 562.919 440c-40.508 0-67.769-27.261-67.769-65.657s27.261-65.657 67.769-65.657m275.657 129.395h-23.038v-54.139h-66.233v54.139h-23.037V310.606h23.037V363.4h66.233v-52.794h23.038z"/></svg>
+    <h1>ONE Hire</h1>
+    <p>Area riservata al team ONE Tech. Inserisci la password del team.</p>
+    <input class="hr-visually-hidden" type="text" name="username" autocomplete="username" value="team-onetech" tabindex="-1" aria-hidden="true">
+    <label class="hr-visually-hidden" for="accesso-password">Password</label>
+    <input id="accesso-password" type="password" name="password" autocomplete="current-password" placeholder="Password" required>
+    <button id="accesso-entra" type="submit">Entra</button>
+    <p class="hr-login-err" id="accesso-errore" hidden></p>
+  </form>
+</main>
+
+<div class="hr-page" id="bacheca" hidden>
+<div class="hr-wrap">
+  <header class="hr-hero">
+    <svg class="hr-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 884 440" fill="none" role="img" aria-label="ONE Tech"><path fill="#6F4DFF" fill-rule="evenodd" d="M146.407 0c85.405 0 145.828 58.682 145.828 142.345 0 83.081-60.423 142.344-145.828 142.344C60.42 284.689 0 225.426 0 142.345 0 58.682 60.42 0 146.407 0m0 67.4c-41.251 0-69.72 30.79-69.72 74.945 0 13.534 2.68 25.81 7.578 36.332-4.452 13.592-12.806 26.558-28.505 36.887 18.38 2.472 39.62 1.741 59.681-4.992 9.124 4.346 19.552 6.718 30.966 6.718 40.669 0 69.141-30.79 69.141-74.945 0-44.156-28.472-74.946-69.141-74.946M745.508 0c84.822.001 137.688 50.547 137.689 130.721v30.793H679.851c8.134 37.184 41.837 57.518 88.897 57.518 39.506-.001 73.202-11.618 95.279-33.114h2.906v73.203c-22.658 16.268-59.264 25.568-101.677 25.568-96.443-.001-162.092-58.102-162.092-142.344C603.164 58.682 662.426 0 745.508 0m2.32 65.65c-32.535 0-60.424 18.016-67.977 49.971h134.791c-5.229-33.117-30.792-49.972-66.814-49.972" clip-rule="evenodd"/><path fill="#6F4DFF" d="M473.755 0c66.813 0 106.324 42.993 106.325 116.777v162.1h-76.117V126.073c-.001-37.762-18.588-58.673-50.541-58.674-35.44 0-56.353 23.817-56.354 66.228v145.25h-76.117V5.812h63.329l2.906 38.926h1.164C404.618 16.268 434.248 0 473.755 0"/><path fill="currentColor" d="M103.158 438.081H80.12V331.148H39.996v-20.542H143.09v20.542h-39.931zm197.841-74.105h57.402v19.966h-57.402v33.597h71.225v20.542h-94.262V310.606h94.262v20.542h-71.225zm261.92-55.29c17.854 0 30.141 3.648 40.316 11.327v25.149h-1.152c-8.64-10.367-22.078-15.934-38.204-15.934-27.262 0-45.5 18.238-45.5 45.115s18.238 45.116 45.5 45.116c15.934 0 29.373-5.376 38.204-15.935h1.152v25.15C592.868 436.161 580.389 440 562.919 440c-40.508 0-67.769-27.261-67.769-65.657s27.261-65.657 67.769-65.657m275.657 129.395h-23.038v-54.139h-66.233v54.139h-23.037V310.606h23.037V363.4h66.233v-52.794h23.038z"/></svg>
+    <div class="hr-hero-text">
+      <p class="hr-eyebrow">ONE Hire · Selezione tecnica</p>
+      <h1 class="hr-title">Controllo candidati</h1>
+      <p class="hr-lead">Ci sono <b data-n="aperte">—</b> candidature tecniche aperte: <b data-n="ritardo">—</b> con la scadenza superata e <b data-n="senza">—</b> senza responsabile o scadenza. Dati del CRM aggiornati il <b data-n="aggiornato">—</b>.</p>
+    </div>
+  </header>
+
+  <nav class="hr-nav" aria-label="Sezioni">
+    <button type="button" class="hr-nav-btn" data-vai="candidati">Candidati</button>
+    <button type="button" class="hr-nav-btn" data-vai="migliori">Migliori candidati</button>
+    <button type="button" class="hr-nav-btn" data-vai="percorso">Percorso</button>
+  </nav>
+
+  <section class="hr-kpis">
+    <div class="hr-card"><div class="hr-kpi-label">Candidature aperte</div><div class="hr-kpi-num" data-n="aperte">—</div></div>
+    <div class="hr-card"><div class="hr-kpi-label">Scadenza superata</div><div class="hr-kpi-num" data-n="ritardo">—</div></div>
+    <div class="hr-card"><div class="hr-kpi-label">Da fare oggi</div><div class="hr-kpi-num" data-n="oggi">—</div></div>
+    <div class="hr-card"><div class="hr-kpi-label">Senza responsabile o scadenza</div><div class="hr-kpi-num" data-n="senza">—</div></div>
+  </section>
+
+  <section class="hr-sec" id="candidati">
+    <div class="hr-head">
+      <h2 class="hr-h2">Candidati</h2>
+      <div class="hr-seg" role="group" aria-label="Vista">
+        <button type="button" class="hr-seg-btn" data-vista-btn="kanban" aria-pressed="true">Kanban</button>
+        <button type="button" class="hr-seg-btn" data-vista-btn="tabella" aria-pressed="false">Tabella</button>
+      </div>
+    </div>
+    <div class="hr-toolbar">
+      <input class="hr-search" type="search" data-f="q" placeholder="Cerca nome, ruolo, stato…" aria-label="Cerca candidato">
+      <select class="dash-select" data-f="ruolo" aria-label="Ruolo">
+        <option value="">Tutti i ruoli</option><option value="SOFTWARE ENGINEER">Software Engineer</option><option value="AI ENGINEER">AI Engineer</option>
+      </select>
+      <select class="dash-select" data-f="chi" aria-label="Responsabile">
+        <option value="">Chiunque</option><option value="LORENZO">Lorenzo</option><option value="MAHMOUD">Mahmoud</option><option value="NISHANT">Nishant</option><option value="CANDIDATO">Candidato</option><option value="AGENTE HR">Agente HR</option><option value="__manca">Senza responsabile</option>
+      </select>
+      <select class="dash-select" data-f="azione" aria-label="Azione in sospeso">
+        <option value="">Qualsiasi azione</option><option value="ritardo">Scadenza superata</option><option value="oggi">Da fare oggi</option><option value="manca">Senza responsabile o scadenza</option>
+      </select>
+      <label class="hr-check"><input type="checkbox" data-f="chiusi"> Mostra chiusi</label>
+    </div>
+    <p class="hr-note"><b data-n="mostrati">—</b> candidati mostrati. Ogni scheda dice chi deve muoversi, entro quando e cosa deve succedere; il bordo rosso segnala una scadenza superata o un dato mancante. Esiti e decisioni si danno nel canale Slack #hr-colloqui.</p>
+    <div class="hr-board" data-vista="kanban">
+        <div class="hr-col" data-col="Nuovi">
+          <div class="hr-col-head"><span class="hr-col-name">Nuovi</span><span class="hr-col-count" data-conta="Nuovi">0</span></div>
+          <div class="hr-col-cards" data-fase="Nuovi"></div>
+        </div>
+        <div class="hr-col" data-col="Questionario">
+          <div class="hr-col-head"><span class="hr-col-name">Questionario</span><span class="hr-col-count" data-conta="Questionario">0</span></div>
+          <div class="hr-col-cards" data-fase="Questionario"></div>
+        </div>
+        <div class="hr-col" data-col="Prima call">
+          <div class="hr-col-head"><span class="hr-col-name">Prima call</span><span class="hr-col-count" data-conta="Prima call">0</span></div>
+          <div class="hr-col-cards" data-fase="Prima call"></div>
+        </div>
+        <div class="hr-col" data-col="Seconda call">
+          <div class="hr-col-head"><span class="hr-col-name">Seconda call</span><span class="hr-col-count" data-conta="Seconda call">0</span></div>
+          <div class="hr-col-cards" data-fase="Seconda call"></div>
+        </div>
+        <div class="hr-col" data-col="Prova in sede">
+          <div class="hr-col-head"><span class="hr-col-name">Prova in sede</span><span class="hr-col-count" data-conta="Prova in sede">0</span></div>
+          <div class="hr-col-cards" data-fase="Prova in sede"></div>
+        </div>
+        <div class="hr-col" data-col="Offerta">
+          <div class="hr-col-head"><span class="hr-col-name">Offerta</span><span class="hr-col-count" data-conta="Offerta">0</span></div>
+          <div class="hr-col-cards" data-fase="Offerta"></div>
+        </div>
+        <div class="hr-col" data-col="Chiusi" hidden>
+          <div class="hr-col-head"><span class="hr-col-name">Chiusi</span><span class="hr-col-count" data-conta="Chiusi">0</span></div>
+          <div class="hr-col-cards" data-fase="Chiusi"></div>
+        </div>
+    </div>
+    <div class="hr-scroll hr-tablecard" data-vista="tabella" hidden>
+      <table class="hr-table">
+        <thead><tr><th>Candidato</th><th>Stato</th><th>Prossima azione</th><th>Chi</th><th>Entro il</th></tr></thead>
+        <tbody data-righe="candidati"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="hr-sec" id="migliori">
+    <div class="hr-head">
+      <h2 class="hr-h2">I migliori candidati: che fine hanno fatto</h2>
+      <select class="dash-select" data-esito aria-label="Filtra per esito">
+        <option value="">Tutti gli esiti</option><option value="Perso">Persi</option><option value="In corso">In corso</option><option value="Scartato da noi">Scartati da noi</option><option value="Assunto">Assunti</option>
+      </select>
+    </div>
+    <p class="hr-note">Dei <b data-n="m-totale">—</b> candidati con punteggio CV da <b data-n="soglia">—</b> in su: <b data-n="m-0">—</b> persi perché non hanno risposto o hanno rinunciato, <b data-n="m-1">—</b> ancora in corso, <b data-n="m-2">—</b> scartati da noi e <b data-n="m-3">—</b> assunti. Il motivo è l'ultima riga della cronologia nel CRM.</p>
+    <div class="hr-scroll hr-tablecard">
+      <table class="hr-table">
+        <thead><tr><th>Candidato</th><th>CV</th><th>Che fine ha fatto</th><th>Fermo da</th><th>Perché</th></tr></thead>
+        <tbody data-righe="migliori"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="hr-sec" id="percorso">
+    <h2 class="hr-h2">Percorso: dove sono i candidati aperti</h2>
+    <div class="hr-card"><div class="hr-chart" data-grafico="percorso"></div></div>
+    <p class="hr-note">Chiuse finora: <b data-n="assunti">—</b> assunti, <b data-n="scartati">—</b> scartati, <b data-n="noninteressati">—</b> non interessati, su <b data-n="totale">—</b> candidature tecniche registrate nel CRM.</p>
+  </section>
+</div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
