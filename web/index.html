@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -114,11 +114,11 @@ body,.hr-wrap,.hr-login{--color-fg:#1b1a22;--color-fg-muted:#6b6878;--color-bg:#
   <form class="hr-login-card" id="accesso-form" autocomplete="on">
     <svg class="hr-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 884 440" fill="none" role="img" aria-label="ONE Tech"><path fill="#6F4DFF" fill-rule="evenodd" d="M146.407 0c85.405 0 145.828 58.682 145.828 142.345 0 83.081-60.423 142.344-145.828 142.344C60.42 284.689 0 225.426 0 142.345 0 58.682 60.42 0 146.407 0m0 67.4c-41.251 0-69.72 30.79-69.72 74.945 0 13.534 2.68 25.81 7.578 36.332-4.452 13.592-12.806 26.558-28.505 36.887 18.38 2.472 39.62 1.741 59.681-4.992 9.124 4.346 19.552 6.718 30.966 6.718 40.669 0 69.141-30.79 69.141-74.945 0-44.156-28.472-74.946-69.141-74.946M745.508 0c84.822.001 137.688 50.547 137.689 130.721v30.793H679.851c8.134 37.184 41.837 57.518 88.897 57.518 39.506-.001 73.202-11.618 95.279-33.114h2.906v73.203c-22.658 16.268-59.264 25.568-101.677 25.568-96.443-.001-162.092-58.102-162.092-142.344C603.164 58.682 662.426 0 745.508 0m2.32 65.65c-32.535 0-60.424 18.016-67.977 49.971h134.791c-5.229-33.117-30.792-49.972-66.814-49.972" clip-rule="evenodd"/><path fill="#6F4DFF" d="M473.755 0c66.813 0 106.324 42.993 106.325 116.777v162.1h-76.117V126.073c-.001-37.762-18.588-58.673-50.541-58.674-35.44 0-56.353 23.817-56.354 66.228v145.25h-76.117V5.812h63.329l2.906 38.926h1.164C404.618 16.268 434.248 0 473.755 0"/><path fill="currentColor" d="M103.158 438.081H80.12V331.148H39.996v-20.542H143.09v20.542h-39.931zm197.841-74.105h57.402v19.966h-57.402v33.597h71.225v20.542h-94.262V310.606h94.262v20.542h-71.225zm261.92-55.29c17.854 0 30.141 3.648 40.316 11.327v25.149h-1.152c-8.64-10.367-22.078-15.934-38.204-15.934-27.262 0-45.5 18.238-45.5 45.115s18.238 45.116 45.5 45.116c15.934 0 29.373-5.376 38.204-15.935h1.152v25.15C592.868 436.161 580.389 440 562.919 440c-40.508 0-67.769-27.261-67.769-65.657s27.261-65.657 67.769-65.657m275.657 129.395h-23.038v-54.139h-66.233v54.139h-23.037V310.606h23.037V363.4h66.233v-52.794h23.038z"/></svg>
     <h1>ONE Hire</h1>
-    <p>Area riservata al team ONE Tech. Inserisci la password del team.</p>
+    <p>Restricted to the ONE Tech team. Enter the team password.</p>
     <input class="hr-visually-hidden" type="text" name="username" autocomplete="username" value="team-onetech" tabindex="-1" aria-hidden="true">
     <label class="hr-visually-hidden" for="accesso-password">Password</label>
     <input id="accesso-password" type="password" name="password" autocomplete="current-password" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Password" required>
-    <button id="accesso-entra" type="submit">Entra</button>
+    <button id="accesso-entra" type="submit">Sign in</button>
     <p class="hr-login-err" id="accesso-errore" hidden></p>
   </form>
 </main>
@@ -128,80 +128,80 @@ body,.hr-wrap,.hr-login{--color-fg:#1b1a22;--color-fg-muted:#6b6878;--color-bg:#
   <header class="hr-hero">
     <svg class="hr-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 884 440" fill="none" role="img" aria-label="ONE Tech"><path fill="#6F4DFF" fill-rule="evenodd" d="M146.407 0c85.405 0 145.828 58.682 145.828 142.345 0 83.081-60.423 142.344-145.828 142.344C60.42 284.689 0 225.426 0 142.345 0 58.682 60.42 0 146.407 0m0 67.4c-41.251 0-69.72 30.79-69.72 74.945 0 13.534 2.68 25.81 7.578 36.332-4.452 13.592-12.806 26.558-28.505 36.887 18.38 2.472 39.62 1.741 59.681-4.992 9.124 4.346 19.552 6.718 30.966 6.718 40.669 0 69.141-30.79 69.141-74.945 0-44.156-28.472-74.946-69.141-74.946M745.508 0c84.822.001 137.688 50.547 137.689 130.721v30.793H679.851c8.134 37.184 41.837 57.518 88.897 57.518 39.506-.001 73.202-11.618 95.279-33.114h2.906v73.203c-22.658 16.268-59.264 25.568-101.677 25.568-96.443-.001-162.092-58.102-162.092-142.344C603.164 58.682 662.426 0 745.508 0m2.32 65.65c-32.535 0-60.424 18.016-67.977 49.971h134.791c-5.229-33.117-30.792-49.972-66.814-49.972" clip-rule="evenodd"/><path fill="#6F4DFF" d="M473.755 0c66.813 0 106.324 42.993 106.325 116.777v162.1h-76.117V126.073c-.001-37.762-18.588-58.673-50.541-58.674-35.44 0-56.353 23.817-56.354 66.228v145.25h-76.117V5.812h63.329l2.906 38.926h1.164C404.618 16.268 434.248 0 473.755 0"/><path fill="currentColor" d="M103.158 438.081H80.12V331.148H39.996v-20.542H143.09v20.542h-39.931zm197.841-74.105h57.402v19.966h-57.402v33.597h71.225v20.542h-94.262V310.606h94.262v20.542h-71.225zm261.92-55.29c17.854 0 30.141 3.648 40.316 11.327v25.149h-1.152c-8.64-10.367-22.078-15.934-38.204-15.934-27.262 0-45.5 18.238-45.5 45.115s18.238 45.116 45.5 45.116c15.934 0 29.373-5.376 38.204-15.935h1.152v25.15C592.868 436.161 580.389 440 562.919 440c-40.508 0-67.769-27.261-67.769-65.657s27.261-65.657 67.769-65.657m275.657 129.395h-23.038v-54.139h-66.233v54.139h-23.037V310.606h23.037V363.4h66.233v-52.794h23.038z"/></svg>
     <div class="hr-hero-text">
-      <p class="hr-eyebrow">ONE Hire · Selezione tecnica</p>
-      <h1 class="hr-title">Controllo candidati</h1>
-      <p class="hr-lead">Ci sono <b data-n="aperte">—</b> candidature tecniche aperte: <b data-n="ritardo">—</b> con la scadenza superata e <b data-n="senza">—</b> senza responsabile o scadenza. Dati del CRM aggiornati il <b data-n="aggiornato">—</b>.</p>
+      <p class="hr-eyebrow">ONE Hire · Tech hiring</p>
+      <h1 class="hr-title">Candidate tracker</h1>
+      <p class="hr-lead">There are <b data-n="aperte">—</b> open technical applications: <b data-n="ritardo">—</b> past their deadline and <b data-n="senza">—</b> with no owner or deadline. CRM data updated <b data-n="aggiornato">—</b>.</p>
     </div>
   </header>
 
-  <nav class="hr-nav" aria-label="Sezioni">
-    <button type="button" class="hr-nav-btn" data-vai="candidati">Candidati</button>
-    <button type="button" class="hr-nav-btn" data-vai="migliori">Migliori candidati</button>
-    <button type="button" class="hr-nav-btn" data-vai="percorso">Percorso</button>
+  <nav class="hr-nav" aria-label="Sections">
+    <button type="button" class="hr-nav-btn" data-vai="candidati">Candidates</button>
+    <button type="button" class="hr-nav-btn" data-vai="migliori">Top candidates</button>
+    <button type="button" class="hr-nav-btn" data-vai="percorso">Pipeline</button>
   </nav>
 
   <section class="hr-kpis">
-    <div class="hr-card"><div class="hr-kpi-label">Candidature aperte</div><div class="hr-kpi-num" data-n="aperte">—</div></div>
-    <div class="hr-card"><div class="hr-kpi-label">Scadenza superata</div><div class="hr-kpi-num" data-n="ritardo">—</div></div>
-    <div class="hr-card"><div class="hr-kpi-label">Da fare oggi</div><div class="hr-kpi-num" data-n="oggi">—</div></div>
-    <div class="hr-card"><div class="hr-kpi-label">Senza responsabile o scadenza</div><div class="hr-kpi-num" data-n="senza">—</div></div>
+    <div class="hr-card"><div class="hr-kpi-label">Open applications</div><div class="hr-kpi-num" data-n="aperte">—</div></div>
+    <div class="hr-card"><div class="hr-kpi-label">Overdue</div><div class="hr-kpi-num" data-n="ritardo">—</div></div>
+    <div class="hr-card"><div class="hr-kpi-label">Due today</div><div class="hr-kpi-num" data-n="oggi">—</div></div>
+    <div class="hr-card"><div class="hr-kpi-label">No owner or deadline</div><div class="hr-kpi-num" data-n="senza">—</div></div>
   </section>
 
   <section class="hr-sec" id="candidati">
     <div class="hr-head">
-      <h2 class="hr-h2">Candidati</h2>
-      <div class="hr-seg" role="group" aria-label="Vista">
+      <h2 class="hr-h2">Candidates</h2>
+      <div class="hr-seg" role="group" aria-label="View">
         <button type="button" class="hr-seg-btn" data-vista-btn="kanban" aria-pressed="true">Kanban</button>
-        <button type="button" class="hr-seg-btn" data-vista-btn="tabella" aria-pressed="false">Tabella</button>
+        <button type="button" class="hr-seg-btn" data-vista-btn="tabella" aria-pressed="false">Table</button>
       </div>
     </div>
     <div class="hr-toolbar">
-      <input class="hr-search" type="search" data-f="q" placeholder="Cerca nome, ruolo, stato…" aria-label="Cerca candidato">
-      <select class="dash-select" data-f="ruolo" aria-label="Ruolo">
-        <option value="">Tutti i ruoli</option><option value="SOFTWARE ENGINEER">Software Engineer</option><option value="AI ENGINEER">AI Engineer</option>
+      <input class="hr-search" type="search" data-f="q" placeholder="Search name, role, status…" aria-label="Search candidate">
+      <select class="dash-select" data-f="ruolo" aria-label="Role">
+        <option value="">All roles</option><option value="SOFTWARE ENGINEER">Software Engineer</option><option value="AI ENGINEER">AI Engineer</option>
       </select>
-      <select class="dash-select" data-f="chi" aria-label="Responsabile">
-        <option value="">Chiunque</option><option value="LORENZO">Lorenzo</option><option value="MAHMOUD">Mahmoud</option><option value="NISHANT">Nishant</option><option value="CANDIDATO">Candidato</option><option value="AGENTE HR">Agente HR</option><option value="__manca">Senza responsabile</option>
+      <select class="dash-select" data-f="chi" aria-label="Owner">
+        <option value="">Anyone</option><option value="LORENZO">Lorenzo</option><option value="MAHMOUD">Mahmoud</option><option value="NISHANT">Nishant</option><option value="CANDIDATO">Candidate</option><option value="AGENTE HR">HR agent</option><option value="__manca">No owner</option>
       </select>
-      <select class="dash-select" data-f="azione" aria-label="Azione in sospeso">
-        <option value="">Qualsiasi azione</option><option value="ritardo">Scadenza superata</option><option value="oggi">Da fare oggi</option><option value="manca">Senza responsabile o scadenza</option>
+      <select class="dash-select" data-f="azione" aria-label="Pending action">
+        <option value="">Any pending action</option><option value="ritardo">Overdue</option><option value="oggi">Due today</option><option value="manca">No owner or deadline</option>
       </select>
-      <label class="hr-check"><input type="checkbox" data-f="chiusi"> Mostra chiusi</label>
+      <label class="hr-check"><input type="checkbox" data-f="chiusi"> Show closed</label>
     </div>
-    <p class="hr-note"><b data-n="mostrati">—</b> candidati mostrati. Ogni scheda dice chi deve muoversi, entro quando e cosa deve succedere; il bordo rosso segnala una scadenza superata o un dato mancante. Esiti e decisioni si danno nel canale Slack #hr-colloqui.</p>
+    <p class="hr-note"><b data-n="mostrati">—</b> candidates shown. Each card shows who has to act, by when and what happens next; a red edge means overdue or missing information. Outcomes and decisions go in the Slack channel #hr-colloqui.</p>
     <div class="hr-board" data-vista="kanban">
-        <div class="hr-col" data-col="Nuovi">
-          <div class="hr-col-head"><span class="hr-col-name">Nuovi</span><span class="hr-col-count" data-conta="Nuovi">0</span></div>
-          <div class="hr-col-cards" data-fase="Nuovi"></div>
+        <div class="hr-col" data-col="New">
+          <div class="hr-col-head"><span class="hr-col-name">New</span><span class="hr-col-count" data-conta="New">0</span></div>
+          <div class="hr-col-cards" data-fase="New"></div>
         </div>
-        <div class="hr-col" data-col="Questionario">
-          <div class="hr-col-head"><span class="hr-col-name">Questionario</span><span class="hr-col-count" data-conta="Questionario">0</span></div>
-          <div class="hr-col-cards" data-fase="Questionario"></div>
+        <div class="hr-col" data-col="Questionnaire">
+          <div class="hr-col-head"><span class="hr-col-name">Questionnaire</span><span class="hr-col-count" data-conta="Questionnaire">0</span></div>
+          <div class="hr-col-cards" data-fase="Questionnaire"></div>
         </div>
-        <div class="hr-col" data-col="Prima call">
-          <div class="hr-col-head"><span class="hr-col-name">Prima call</span><span class="hr-col-count" data-conta="Prima call">0</span></div>
-          <div class="hr-col-cards" data-fase="Prima call"></div>
+        <div class="hr-col" data-col="First call">
+          <div class="hr-col-head"><span class="hr-col-name">First call</span><span class="hr-col-count" data-conta="First call">0</span></div>
+          <div class="hr-col-cards" data-fase="First call"></div>
         </div>
-        <div class="hr-col" data-col="Seconda call">
-          <div class="hr-col-head"><span class="hr-col-name">Seconda call</span><span class="hr-col-count" data-conta="Seconda call">0</span></div>
-          <div class="hr-col-cards" data-fase="Seconda call"></div>
+        <div class="hr-col" data-col="Second call">
+          <div class="hr-col-head"><span class="hr-col-name">Second call</span><span class="hr-col-count" data-conta="Second call">0</span></div>
+          <div class="hr-col-cards" data-fase="Second call"></div>
         </div>
-        <div class="hr-col" data-col="Prova in sede">
-          <div class="hr-col-head"><span class="hr-col-name">Prova in sede</span><span class="hr-col-count" data-conta="Prova in sede">0</span></div>
-          <div class="hr-col-cards" data-fase="Prova in sede"></div>
+        <div class="hr-col" data-col="On-site test">
+          <div class="hr-col-head"><span class="hr-col-name">On-site test</span><span class="hr-col-count" data-conta="On-site test">0</span></div>
+          <div class="hr-col-cards" data-fase="On-site test"></div>
         </div>
-        <div class="hr-col" data-col="Offerta">
-          <div class="hr-col-head"><span class="hr-col-name">Offerta</span><span class="hr-col-count" data-conta="Offerta">0</span></div>
-          <div class="hr-col-cards" data-fase="Offerta"></div>
+        <div class="hr-col" data-col="Offer">
+          <div class="hr-col-head"><span class="hr-col-name">Offer</span><span class="hr-col-count" data-conta="Offer">0</span></div>
+          <div class="hr-col-cards" data-fase="Offer"></div>
         </div>
-        <div class="hr-col" data-col="Chiusi" hidden>
-          <div class="hr-col-head"><span class="hr-col-name">Chiusi</span><span class="hr-col-count" data-conta="Chiusi">0</span></div>
-          <div class="hr-col-cards" data-fase="Chiusi"></div>
+        <div class="hr-col" data-col="Closed" hidden>
+          <div class="hr-col-head"><span class="hr-col-name">Closed</span><span class="hr-col-count" data-conta="Closed">0</span></div>
+          <div class="hr-col-cards" data-fase="Closed"></div>
         </div>
     </div>
     <div class="hr-scroll hr-tablecard" data-vista="tabella" hidden>
       <table class="hr-table">
-        <thead><tr><th>Candidato</th><th>Stato</th><th>Prossima azione</th><th>Chi</th><th>Entro il</th></tr></thead>
+        <thead><tr><th>Candidate</th><th>Status</th><th>Next action</th><th>Owner</th><th>Due</th></tr></thead>
         <tbody data-righe="candidati"></tbody>
       </table>
     </div>
@@ -209,24 +209,24 @@ body,.hr-wrap,.hr-login{--color-fg:#1b1a22;--color-fg-muted:#6b6878;--color-bg:#
 
   <section class="hr-sec" id="migliori">
     <div class="hr-head">
-      <h2 class="hr-h2">I migliori candidati: che fine hanno fatto</h2>
-      <select class="dash-select" data-esito aria-label="Filtra per esito">
-        <option value="">Tutti gli esiti</option><option value="Perso">Persi</option><option value="In corso">In corso</option><option value="Scartato da noi">Scartati da noi</option><option value="Assunto">Assunti</option>
+      <h2 class="hr-h2">Top candidates: what happened to them</h2>
+      <select class="dash-select" data-esito aria-label="Filter by outcome">
+        <option value="">All outcomes</option><option value="Lost">Lost</option><option value="In progress">In progress</option><option value="Rejected by us">Rejected by us</option><option value="Hired">Hired</option>
       </select>
     </div>
-    <p class="hr-note">Dei <b data-n="m-totale">—</b> candidati con punteggio CV da <b data-n="soglia">—</b> in su: <b data-n="m-0">—</b> persi perché non hanno risposto o hanno rinunciato, <b data-n="m-1">—</b> ancora in corso, <b data-n="m-2">—</b> scartati da noi e <b data-n="m-3">—</b> assunti. Il motivo è l'ultima riga della cronologia nel CRM.</p>
+    <p class="hr-note">Of the <b data-n="m-totale">—</b> candidates with a CV score of <b data-n="soglia">—</b> or more: <b data-n="m-0">—</b> lost because they did not reply or withdrew, <b data-n="m-1">—</b> still in progress, <b data-n="m-2">—</b> rejected by us and <b data-n="m-3">—</b> hired. The reason is the last line of the CRM history (written in Italian by the HR agent).</p>
     <div class="hr-scroll hr-tablecard">
       <table class="hr-table">
-        <thead><tr><th>Candidato</th><th>CV</th><th>Che fine ha fatto</th><th>Fermo da</th><th>Perché</th></tr></thead>
+        <thead><tr><th>Candidate</th><th>CV</th><th>Outcome</th><th>Idle for</th><th>Why</th></tr></thead>
         <tbody data-righe="migliori"></tbody>
       </table>
     </div>
   </section>
 
   <section class="hr-sec" id="percorso">
-    <h2 class="hr-h2">Percorso: dove sono i candidati aperti</h2>
+    <h2 class="hr-h2">Pipeline: where open candidates are</h2>
     <div class="hr-card"><div class="hr-chart" data-grafico="percorso"></div></div>
-    <p class="hr-note">Chiuse finora: <b data-n="assunti">—</b> assunti, <b data-n="scartati">—</b> scartati, <b data-n="noninteressati">—</b> non interessati, su <b data-n="totale">—</b> candidature tecniche registrate nel CRM.</p>
+    <p class="hr-note">Closed so far: <b data-n="assunti">—</b> hired, <b data-n="scartati">—</b> rejected, <b data-n="noninteressati">—</b> not interested, out of <b data-n="totale">—</b> technical applications in the CRM.</p>
   </section>
 </div>
 </div>
