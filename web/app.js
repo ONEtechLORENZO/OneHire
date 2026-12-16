@@ -224,7 +224,7 @@
     ev.preventDefault();
     errore.hidden = true; bottone.disabled = true;
     try {
-      const dati = await apri(campo.value);
+      const dati = await apri(campo.value.trim());
       TUTTE = schede(Array.isArray(dati.joblead) ? dati.joblead : []);
       const quando = new Date(dati.aggiornato);
       set('[data-n="aggiornato"]', isNaN(quando) ? '—' : quando.toLocaleString('it-IT', {day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit'}));

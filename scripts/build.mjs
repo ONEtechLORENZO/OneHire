@@ -3,7 +3,8 @@
 import {webcrypto as crypto} from 'node:crypto';
 import {readFile, writeFile, mkdir, copyFile} from 'node:fs/promises';
 
-const password = process.env.DASHBOARD_PASSWORD || '';
+// Spazi e a capo all'inizio o alla fine (copiando la password nei secrets) non contano.
+const password = (process.env.DASHBOARD_PASSWORD || '').trim();
 if (password.length < 16) throw new Error('DASHBOARD_PASSWORD mancante o troppo corta: servono almeno 16 caratteri.');
 
 const COLONNE = ['id', 'nome', 'cognome', 'ruolo', 'stato', 'punteggio', 'livello', 'prossimaAzione', 'chi', 'entroIl', 'creato', 'modificato', 'ultimaNota'];
